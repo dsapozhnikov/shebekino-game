@@ -1,1 +1,0 @@
-[out:json][timeout:150];rel(4759653);map_to_area->.town;(way(area.town)["highway"];way(area.town)["railway"="rail"];way(area.town)["amenity"="parking"];node(area.town)["highway"~"^(crossing|traffic_signals|bus_stop|mini_roundabout)$"];);out geom;
